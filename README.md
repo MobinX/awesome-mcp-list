@@ -1,6 +1,7 @@
 # Awesome MCP Servers - Concise List
 Note that this list is continuously updating and improving. Please star this repo if you find it useful – it's worth bookmarking!
 -   **[aqrlouhanjoauhan/seo360](https://github.com/aqrlouhanjoauhan/seo360)** [![GitHub stars](https://img.shields.io/github/stars/aqrlouhanjoauhan/seo360?style=social)](https://github.com/aqrlouhanjoauhan/seo360): Local MCP server for DataForSEO APIs supporting SERP analysis, keyword research, backlink audits, and domain metrics using JSON presets exported from the SEO360 Chrome extension; requires your own DataForSEO credentials.
+-   **[codesbykhairannoor/thismyown-mcp](https://github.com/codesbykhairannoor/thismyown-mcp)** [![GitHub stars](https://img.shields.io/github/stars/codesbykhairannoor/thismyown-mcp?style=social)](https://github.com/codesbykhairannoor/thismyown-mcp): 100% local-first, zero-upload privacy suite (48 tools, v1.4.1) — PDF text extraction/redaction/crop/merge, Sharp WebP/AVIF & region blur, QR decode/encode & 12+ barcodes, and hardened GPU FFmpeg video/audio (`npx -y thismyown-mcp`).
 ## Contents
 -   [🌐 Browser Control](#-browser-control)
 -   [📱 Mobile Device Control](#-mobile-device-control)
