@@ -1,5 +1,6 @@
 # Awesome MCP Servers - Concise List
 Note that this list is continuously updating and improving. Please star this repo if you find it useful – it's worth bookmarking!
+-   **[aqrlouhanjoauhan/seo360](https://github.com/aqrlouhanjoauhan/seo360)** [![GitHub stars](https://img.shields.io/github/stars/aqrlouhanjoauhan/seo360?style=social)](https://github.com/aqrlouhanjoauhan/seo360): Local MCP server for DataForSEO APIs supporting SERP analysis, keyword research, backlink audits, and domain metrics using JSON presets exported from the SEO360 Chrome extension; requires your own DataForSEO credentials.
 ## Contents
 -   [🌐 Browser Control](#-browser-control)
 -   [📱 Mobile Device Control](#-mobile-device-control)
