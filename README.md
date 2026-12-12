@@ -26,6 +26,7 @@ Note that this list is continuously updating and improving. Please star this rep
 -   [🎮 Gaming](#-gaming)
 -   [🧠 Knowledge & Memory](#-knowledge--memory)
 -   [⚖️ Legal & Compliance](#️-legal--compliance)
+-   **[usernamap/eu-b2b-compliance-mcp](https://github.com/usernamap/eu-b2b-compliance-mcp)** [![GitHub stars](https://img.shields.io/github/stars/usernamap/eu-b2b-compliance-mcp?style=social)](https://github.com/usernamap/eu-b2b-compliance-mcp): Stateless deterministic Pan-EU 2026 B2B compliance Remote MCP server (`https://compliance.bltech.tech/mcp`, 27 read-only tools): 7 EU e-invoice formats (Factur-X PDF/A-3, Peppol UBL, XRechnung 3.0, NLCIUS, ebInterface, FatturaPA, KSeF, Facturae), Stripe/Paddle/Polar -> PDF/A-3, live INSEE/VIES Art. 138/OpenPeppol & ISO 20022 SEPA.
 -   [🗺️ Location Services](#️-location-services)
 -   [🎯 Marketing](#-marketing)
 -   [📊 Monitoring](#-monitoring)
