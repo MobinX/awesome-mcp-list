@@ -8,6 +8,7 @@ Note that this list is continuously updating and improving. Please star this rep
 -   **[careerboomAI/careerboom-mcp](https://github.com/careerboomAI/careerboom-mcp)** [![GitHub stars](https://img.shields.io/github/stars/careerboomAI/careerboom-mcp?style=social)](https://github.com/careerboomAI/careerboom-mcp): -   **[careerboomAI/careerboom-mcp](https://github.com/careerboomAI/careerboom-mcp)** [![GitHub stars](https://img.shields.io/github/stars/careerboomAI/careerboom-mcp?style=social)](https://github.com/careerboomAI/careerboom-mcp)
 -   **[ltvspot/library-of-alexandria-mcp](https://github.com/ltvspot/library-of-alexandria-mcp)** [![GitHub stars](https://img.shields.io/github/stars/ltvspot/library-of-alexandria-mcp?style=social)](https://github.com/ltvspot/library-of-alexandria-mcp): Library of Alexandria: 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial; remote Streamable HTTP endpoint `https://mcp.libraryofalexandria.com/mcp`, no key needed.
 ## Contents
+- [awe](https://github.com/awehq/awe-mcp) - Personal assistant MCP — memory, calendar, mail, files, reminders, and browser errands. Remote Streamable HTTP + OAuth: `https://mcp.awe.run/mcp` · docs: https://awe.run/mcp/.
 -   [🌐 Browser Control](#-browser-control)
 -   [📱 Mobile Device Control](#-mobile-device-control)
 -   [🎨 Art & Culture](#-art--culture)
