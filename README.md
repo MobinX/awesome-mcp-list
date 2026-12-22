@@ -1981,3 +1981,4 @@ This list is released under [CC0 1.0 Universal](./LICENSE).
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=MobinX/awesome-mcp-list&type=Date" />
  </picture>
 </a>
+-   **[zsthimself/fatedial-bazi-mcp](https://github.com/zsthimself/fatedial-bazi-mcp)** [![GitHub stars](https://img.shields.io/github/stars/zsthimself/fatedial-bazi-mcp?style=social)](https://github.com/zsthimself/fatedial-bazi-mcp): Deterministic Chinese calendar & BaZi MCP server (`npx -y fatedial-bazi-mcp`, zero API keys, MIT) with 6 local tools: Four Pillars chart, Life K-Line, Ziwei Doushu, Chinese Almanac (Tong Shu), BaZi Compatibility, and 2027 Tai Sui.
