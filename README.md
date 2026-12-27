@@ -2041,3 +2041,4 @@ This list is released under [CC0 1.0 Universal](./LICENSE).
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=MobinX/awesome-mcp-list&type=Date" />
  </picture>
 </a>
+-   **[stunlist1/pagepulse](https://github.com/stunlist1/pagepulse)** [![GitHub stars](https://img.shields.io/github/stars/stunlist1/pagepulse?style=social)](https://github.com/stunlist1/pagepulse): Autonomous web-page, price-drop, restock, and competitor/ToS change monitor with 15-minute Cloudflare Cron alerts, SSRF protection, JSON/RSS feeds, Streamable HTTP MCP, A2A, and $0.01 USDC x402.
