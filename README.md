@@ -2464,3 +2464,5 @@ This list is released under [CC0 1.0 Universal](./LICENSE).
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=MobinX/awesome-mcp-list&type=Date" />
  </picture>
 </a>
+
+-   **[reenva/shiqu-MCP](https://github.com/reenva/shiqu-MCP)** [![GitHub stars](https://img.shields.io/github/stars/reenva/shiqu-MCP?style=social)](https://github.com/reenva/shiqu-MCP): Remote MCP server for discovering Chinese new-tech products, rankings, and discussions on Shiqu, with public read-only tools and OAuth-gated product submissions.
