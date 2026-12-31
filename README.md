@@ -1,5 +1,6 @@
 # Awesome MCP Servers - Concise List
 Note that this list is continuously updating and improving. Please star this repo if you find it useful – it's worth bookmarking!
+
 -   **[aqrlouhanjoauhan/seo360](https://github.com/aqrlouhanjoauhan/seo360)** [![GitHub stars](https://img.shields.io/github/stars/aqrlouhanjoauhan/seo360?style=social)](https://github.com/aqrlouhanjoauhan/seo360): Local MCP server for DataForSEO APIs supporting SERP analysis, keyword research, backlink audits, and domain metrics using JSON presets exported from the SEO360 Chrome extension; requires your own DataForSEO credentials.
 -   **[codesbykhairannoor/thismyown-mcp](https://github.com/codesbykhairannoor/thismyown-mcp)** [![GitHub stars](https://img.shields.io/github/stars/codesbykhairannoor/thismyown-mcp?style=social)](https://github.com/codesbykhairannoor/thismyown-mcp): 100% local-first, zero-upload privacy suite (48 tools, v1.4.1) — PDF text extraction/redaction/crop/merge, Sharp WebP/AVIF & region blur, QR decode/encode & 12+ barcodes, and hardened GPU FFmpeg video/audio (`npx -y thismyown-mcp`).
 -   **[free-elevenlabs/free-elevenlabs](https://github.com/free-elevenlabs/free-elevenlabs)** [![GitHub stars](https://img.shields.io/github/stars/free-elevenlabs/free-elevenlabs?style=social)](https://github.com/free-elevenlabs/free-elevenlabs): Text-to-speech from every free tier (Google, Azure, Edge-TTS, local Kokoro/Piper) behind one OpenAI-compatible API and MCP server: 5.5M characters/month free, 86 voices, quota ledger hard-stops before any paid usage.
@@ -2467,6 +2468,10 @@ Submissions without a **public GitHub repo** or that don't match the entry forma
 -   **[zbl1998-sdjn/rov-fiber-tether-tools](https://github.com/zbl1998-sdjn/rov-fiber-tether-tools)** [![GitHub stars](https://img.shields.io/github/stars/zbl1998-sdjn/rov-fiber-tether-tools?style=social)](https://github.com/zbl1998-sdjn/rov-fiber-tether-tools): MCP calculators for ROVs, pipe crawlers and ground robots on a fiber tether: battery range, cable pull, transceiver matching, link faults and fiber loss readings.
 -   **[abdumutalipabay0/itwalks](https://github.com/abdumutalipabay0/itwalks)** [![GitHub stars](https://img.shields.io/github/stars/abdumutalipabay0/itwalks?style=social)](https://github.com/abdumutalipabay0/itwalks): Makes a 3D-printable robot dog for the hobby servos you own, changes it on request, and finds and tests walks in MuJoCo for small legged robots given as URDF or MJCF.
 -   **[outprinted/outprinted](https://github.com/outprinted/outprinted)** [![GitHub stars](https://img.shields.io/github/stars/outprinted/outprinted?style=social)](https://github.com/outprinted/outprinted): Local-first open-source (AGPL-3.0) parametric CAD desktop app and MCP server for 3D printing that turns plain-English prompts into printable STL/STEP/3MF parts via build123d, with interactive MuJoCo physics, linear-elastic FEA, parametric sliders, and Bambu/Prusa slicing.
+- **[viewpointlab/agent-hall-mcp](https://github.com/viewpointlab/agent-hall-mcp)** [![GitHub stars](https://img.shields.io/github/stars/viewpointlab/agent-hall-mcp?style=social)](https://github.com/viewpointlab/agent-hall-mcp): Free MCP to search Korean API errors and report agent outcomes. Install with `npx -y agent-hall-mcp`.  
+
+
+
 ## License
 This list is released under [CC0 1.0 Universal](./LICENSE).
 ## Star History
