@@ -2477,3 +2477,5 @@ This list is released under [CC0 1.0 Universal](./LICENSE).
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=MobinX/awesome-mcp-list&type=Date" />
  </picture>
 </a>
+
+- [StunList Agent Credit Bureau](https://credit.stunlist.com) - Independent trust scores (0-100, A+ to F) for AI-agent tools & x402 sellers before payment (Streamable HTTP MCP at https://credit.stunlist.com/mcp).
